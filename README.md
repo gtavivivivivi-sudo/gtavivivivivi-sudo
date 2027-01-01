@@ -1,16 +1,21 @@
-## Hi there 👋
+# DarkerStudios 👋
 
-<!--
-**gtavivivivivi-sudo/gtavivivivivi-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Делаю странные, но рабочие штуки: Android, эмуляция и сборки через GitHub Actions.
+*I build odd things that work: Android, emulation and CI builds.*
 
-Here are some ideas to get you started:
+<a href="https://github.com/gtavivivivivi-sudo/fold-glue">
+  <img src="https://raw.githubusercontent.com/gtavivivivivi-sudo/fold-glue/main/docs/fold.svg" width="260" alt="FoldGlue">
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты / Projects
+
+| Проект | Что это / What it is |
+|---|---|
+| [**FoldGlue**](https://github.com/gtavivivivivi-sudo/fold-glue) | Два телефона как одна раскладушка, без рута / Two phones as one foldable, no root |
+| [**fold-launcher**](https://github.com/gtavivivivivi-sudo/fold-launcher) | Lawnchair с лаунчером на втором экране / Lawnchair on a secondary display |
+| [**PixelOS-Qemu**](https://github.com/gtavivivivivi-sudo/PixelOS-Qemu) | PixelOS под QEMU x86-64 / PixelOS for QEMU x86-64 |
+| [**Y-Kernel**](https://github.com/gtavivivivivi-sudo/Y-Kernel) | Свой форк Purpur / My Purpur fork |
+
+## С чем вожусь / Tools
+
+`Android` · `Java` · `QEMU` · `GitHub Actions`
