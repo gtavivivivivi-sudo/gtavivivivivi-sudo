@@ -3,10 +3,6 @@
 Делаю странные, но рабочие штуки: Android, эмуляция и сборки через GitHub Actions.
 *I build odd things that work: Android, emulation and CI builds.*
 
-<a href="https://github.com/gtavivivivivi-sudo/fold-glue">
-  <img src="https://raw.githubusercontent.com/gtavivivivivi-sudo/fold-glue/main/docs/fold.svg" width="260" alt="FoldGlue">
-</a>
-
 ## Проекты / Projects
 
 | Проект | Что это / What it is |
